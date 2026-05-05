@@ -1,6 +1,6 @@
 #  Flutter Booking App — Eksperimen Aplikasi Mobile
 
-Project Flutter ini merupakan aplikasi eksperimen untuk mata kuliah **Aplikasi Mobile (Pertemuan 3)**. Aplikasi ini mensimulasikan sistem pemesanan tiket kereta sederhana dengan manajemen data stasiun, booking, dan rekomendasi.
+Project Flutter ini merupakan aplikasi eksperimen untuk mata kuliah **Aplikasi Mobile 
 
 ---
 
