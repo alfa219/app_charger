@@ -89,7 +89,7 @@ Pastikan sudah terinstall:
 
 | Nama | Peran |
 |---|---|
-| Alfa | Developer |
+| dito | Developer |
 
 ---
 
